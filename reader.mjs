@@ -1,7 +1,7 @@
 // No browser, external dependencies, login, or site mutations.
 export const MAX_BODY = 2_000_000;
 const USER_AGENT =
-  "WikiruReader/1.1 (+https://github.com/riyonasan/Wikiru-Reader-MCP)";
+  "WikiruReader/1.2 (+https://github.com/riyonasan/Wikiru-Reader-MCP)";
 const TTL = 10 * 60_000,
   ROBOT_TTL = 60 * 60_000,
   MIN_GAP = 2000;
